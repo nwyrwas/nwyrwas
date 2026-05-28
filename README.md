@@ -44,6 +44,14 @@ Recent **Computer Science graduate** from **Southern New Hampshire University** 
 
 ## 🚀 Featured Projects
 
+### Project Alpha(Private Repo) — Autonomous AI Swing Trading Bot
+Autonomous multi-model trading system that screens the S&P 500 daily, executes trades, and retrains its own reinforcement learning agent on live results.
+- **Stack**: Python, PyTorch, Stable-Baselines3, Claude API (Haiku + Sonnet), Alpaca API, PostgreSQL, APScheduler
+- **AI Pipeline**: Three-tier Claude pipeline — Haiku for bulk screening of 477 S&P 500 stocks → Sonnet for deep analysis → weighted composite scoring above a 7.5 threshold
+- **RL Agent**: PPO agent (Stable-Baselines3 + PyTorch, Apple Silicon MPS) trained on 3–5 years of S&P 500 data — 54.67% win rate and positive Sharpe ratio on held-out backtest data
+- **Risk Management**: Two-layer system with server-side GTC stop-loss orders on Alpaca and a ratchet stop that locks in profit automatically at +5%, +10%, and +15%
+- **Automation**: 6 APScheduler daily jobs running unattended — research, trade execution, and intraday monitoring — with full PostgreSQL trade journaling feeding a weekly RL retrain loop
+
 ### [UptraceIQ](https://github.com/nwyrwas/UptraceIQ) — System Health Monitoring Platform
 Distributed system health monitor with async concurrent checks, intelligent alerting, and a real-time React dashboard.
 - **Stack**: Java 21, Spring Boot 3, CompletableFuture, AWS SNS, React, PostgreSQL
@@ -75,7 +83,10 @@ Next.js 14 finance application with AI-powered transaction categorization and re
 
 ## 💼 Professional Experience
 
-**Autocare Technician** @ Walmart *(June 2025 - Present)*
+**Quality Technician** @ TEQ – A Toppan Company *(March 2026 - Present)*
+Precision dimensional inspection, SPC data logging, ISO 13485 non-conformance documentation, and production floor advisory in a regulated manufacturing environment
+
+**Autocare Technician** @ Walmart *(June 2025 - March 2026)*
 Vehicle maintenance, diagnostics, safety inspections, and customer service
 
 **Generative AI Engineer (Internship)** @ Reality AI *(Dec 2024 - Apr 2025)*
