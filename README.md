@@ -44,13 +44,18 @@ Recent **Computer Science graduate** from **Southern New Hampshire University** 
 
 ## 🚀 Featured Projects
 
-### Project Alpha(Private Repo) — Autonomous AI Swing Trading Bot
-Autonomous multi-model trading system that screens the S&P 500 daily, executes trades, and retrains its own reinforcement learning agent on live results.
-- **Stack**: Python, PyTorch, Stable-Baselines3, Claude API (Haiku + Sonnet), Alpaca API, PostgreSQL, APScheduler
-- **AI Pipeline**: Three-tier Claude pipeline — Haiku for bulk screening of 477 S&P 500 stocks → Sonnet for deep analysis → weighted composite scoring above a 7.5 threshold
-- **RL Agent**: PPO agent (Stable-Baselines3 + PyTorch, Apple Silicon MPS) trained on 3–5 years of S&P 500 data — 54.67% win rate and positive Sharpe ratio on held-out backtest data
-- **Risk Management**: Two-layer system with server-side GTC stop-loss orders on Alpaca and a ratchet stop that locks in profit automatically at +5%, +10%, and +15%
-- **Automation**: 6 APScheduler daily jobs running unattended — research, trade execution, and intraday monitoring — with full PostgreSQL trade journaling feeding a weekly RL retrain loop
+### Project Alpha (Private Repo) — AI Swing Trading Research Bot
+Autonomous bot that researches the S&P 500 with Claude every trading morning, trades on paper, and has to prove each idea on unseen data before it is trusted. In active development.
+- **Stack**: Python, Claude API (Haiku + Opus), PyTorch, Stable-Baselines3, Alpaca API, PostgreSQL
+- **AI Pipeline**: Rule filters → Claude Haiku quick screen → Claude Opus deep research on the top 15 → weighted score → PPO model makes the buy-or-skip call
+- **Research**: 12 trading signals tested against the S&P 500 after costs, with rules written before results and one final test on held-out years. None has passed yet, so it stays on paper money
+- **Reliability**: Runs unattended every trading day, with a watchdog, automatic restart, daily order reconciliation against Alpaca, and database backups
+
+### iOS Alarm App (Private Repo) — Prove You're Awake
+Free iPhone alarm for heavy sleepers that keeps coming back until you finish a short mission, such as push-ups counted by the camera. Planning is done and prototyping is next.
+- **Planned stack**: Swift, SwiftUI, AlarmKit, on-device camera processing (iOS 26+)
+- **Privacy**: Designed to work offline, with no account and no camera images saved or sent
+- **Process**: Built with Claude Code and a team of role-based AI agents, with a review gate at the end of every phase
 
 ### [UptraceIQ](https://github.com/nwyrwas/UptraceIQ) — System Health Monitoring Platform
 Distributed system health monitor with async concurrent checks, intelligent alerting, and a real-time React dashboard.
@@ -83,22 +88,25 @@ Next.js 14 finance application with AI-powered transaction categorization and re
 
 ## 💼 Professional Experience
 
-**Quality Technician** @ TEQ – A Toppan Company *(March 2026 - Present)*
+**Junior Design QA Engineer** @ Other World Computing (OWC) *(Jul 2026 - Present)*
+Execute EVT/DVT/PVT test plans for Thunderbolt, USB4, and USB storage and connectivity products across Mac, Windows, and Linux. Investigate root causes of host crashes and link failures, validate firmware, run reliability and data-integrity testing, and built a validation-matrix generation tool adopted by teammates.
+
+**Quality Technician** @ TEQ – A Toppan Company *(Mar 2026 - Jul 2026)*
 Precision dimensional inspection, SPC data logging, ISO 13485 non-conformance documentation, and production floor advisory in a regulated manufacturing environment
 
-**Autocare Technician** @ Walmart *(June 2025 - March 2026)*
+**Autocare Technician** @ Walmart *(Jun 2025 - Mar 2026)*
 Vehicle maintenance, diagnostics, safety inspections, and customer service
 
-**Generative AI Engineer (Internship)** @ Reality AI *(Dec 2024 - Apr 2025)*
+**Generative AI Engineer (Internship)** @ Reality AI Lab *(Dec 2024 - Apr 2025)*
 Built Marvel AI (Teaching Assistant) and Sky AI (Career Coach) using LangChain, LlamaIndex, RAG workflows, OpenAI embeddings, and Redis Vector Search. Deployed on Google Cloud Run with LangSmith optimization.
 
-**Full-Stack Developer (Internship)** @ Connectify *(Oct 2024 - Dec 2024)*
+**Full-Stack Developer (Internship)** @ Connectyfi *(Oct 2024 - Dec 2024)*
 Developed scalable web applications with Django/React/Vue, built RESTful APIs, implemented CI/CD pipelines with GitHub Actions, and collaborated in agile teams for production-ready solutions.
 
 **Software Developer (Full-Stack) (Internship)** @ Radical AI *(Apr 2024 - Aug 2024)*
 Built AI career companion platform with React/Python, integrated third-party APIs, performed unit/integration testing, and maintained technical documentation.
 
-**Manufacturing Process Leader — Training Department** @ Stryker Medical *(Dec 2019 - Jun 2023)*
+**Manufacturing Process Lead** @ Stryker Sage *(Feb 2017 - Jun 2023)*
 Led FDA/ISO 13485 compliant training programs, managed Document Change Orders (DCOs), audited production floors, and mentored teams in regulated medical device manufacturing.
 
 **Infantry Rifleman** @ United States Marine Corps *(Aug 2013 - Dec 2016)*
