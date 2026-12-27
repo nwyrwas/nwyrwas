@@ -57,33 +57,6 @@ Free iPhone alarm for heavy sleepers that keeps coming back until you finish a s
 - **Privacy**: Designed to work offline, with no account and no camera images saved or sent
 - **Process**: Built with Claude Code and a team of role-based AI agents, with a review gate at the end of every phase
 
-### [UptraceIQ](https://github.com/nwyrwas/UptraceIQ) — System Health Monitoring Platform
-Distributed system health monitor with async concurrent checks, intelligent alerting, and a real-time React dashboard.
-- **Stack**: Java 21, Spring Boot 3, CompletableFuture, AWS SNS, React, PostgreSQL
-- **Concurrency**: Parallel health checks via CompletableFuture — non-blocking, timeout-aware, fault-isolated per service
-- **Alerting**: Multi-channel AWS SNS notifications triggered on threshold breaches with configurable severity levels
-- **Dashboard**: React frontend with live status indicators, historical uptime graphs, and incident timeline
-
-### [PulseBoard](https://github.com/nwyrwas/PulseBoard) — Real-Time Data Pipeline & Live Dashboard
-End-to-end data pipeline that ingests trending stories from Hacker News and NewsAPI, transforms and ranks them with dbt, orchestrates hourly runs with Airflow, and serves everything through a live Next.js dashboard.
-- **Stack**: Python 3.13, PostgreSQL, dbt, Apache Airflow, FastAPI, Next.js 14, Tailwind CSS, SWR
-- **Pipeline**: Automated hourly ingestion with idempotent upserts, staging/marts transformation layers, 6 passing data quality tests
-- **API**: FastAPI REST API with 3 endpoints — GET /trending, GET /hn/stories, GET /news/articles — with auto-generated Swagger docs
-- **Frontend**: Responsive Next.js dashboard with auto-refresh, proportional volume bars, loading and error states per component
-
-### [Neural-OS](https://github.com/nwyrwas/neural-os) — AI-Powered Notes Application
-Full-stack app with semantic search and context-aware responses using RAG pipelines.
-- **Stack**: React, FastAPI, OpenAI API, Pinecone, Supabase, PostgreSQL
-- **Technical**: OpenAI text-embedding-3-small, Pinecone vector database, Google/GitHub OAuth, RAG pipeline with GPT-4o-mini
-- **Architecture**: Notes → Supabase → OpenAI embeddings → Pinecone → Semantic search & AI-synthesized answers
-- **Innovation**: Finds notes by meaning not keywords — search "machine learning projects" finds notes about "neural networks"
-
-### [LedgerIQ](https://github.com/nwyrwas/LedgerIq) — Personal Finance Manager with AI Categorization
-Next.js 14 finance application with AI-powered transaction categorization and real-time analytics.
-- **Stack**: Next.js 14, TypeScript, Prisma, PostgreSQL, OpenAI GPT-4, Tailwind CSS, Recharts
-- **Features**: AI transaction categorization, real-time budget tracking, interactive Recharts visualizations
-- **Quality**: 96.7% TypeScript coverage, Prisma ORM for type-safe database queries
-
 ---
 
 ## 💼 Professional Experience
@@ -118,8 +91,9 @@ Ground combat operations, reconnaissance missions, weapons systems operation, an
 
 | Status | Project | Description |
 |--------|---------|-------------|
-| 📐 Planning | [**NexaMetrics**](https://github.com/nwyrwas/NexaMetrics) | High-volume data ingestion — Java, S3 data lake, Lambda |
-| 🛰️ Planning | [**TelemIO**](https://github.com/nwyrwas/TelemIO) | Real-time IoT telemetry dashboard — Java, AWS Kinesis, React |
+| 🔨 Building | **Project Alpha** | AI swing trading research bot, running on paper money |
+| 📐 Planning | **iOS Alarm App** | Free iPhone alarm that makes you prove you're awake |
+| 🔨 Building | **Benchmarking Suite** | A tool used for benchmarking |
 
 ---
 
