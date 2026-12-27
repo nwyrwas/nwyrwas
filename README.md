@@ -55,7 +55,6 @@ Autonomous bot that researches the S&P 500 with Claude every trading morning, tr
 Free iPhone alarm for heavy sleepers that keeps coming back until you finish a short mission, such as push-ups counted by the camera. Planning is done and prototyping is next.
 - **Planned stack**: Swift, SwiftUI, AlarmKit, on-device camera processing (iOS 26+)
 - **Privacy**: Designed to work offline, with no account and no camera images saved or sent
-- **Process**: Built with Claude Code and a team of role-based AI agents, with a review gate at the end of every phase
 
 ---
 
